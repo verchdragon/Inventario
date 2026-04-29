@@ -1,0 +1,55 @@
+[07-Nov-2025 00:48:07 Europe/Berlin] 🟡 Liberar equipo iniciado: 2025-11-07 00:48:07
+[06-Nov-2025 18:14:22 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-06 18:14:22
+[06-Nov-2025 18:14:22 America/Mexico_City] ✅ Fotos subidas: {"foto1":"uploads\/bajas\/reuso_53_1_20251106_181422.png","foto2":"uploads\/bajas\/reuso_53_2_20251106_181422.png"}
+[06-Nov-2025 18:14:27 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-06 18:14:27
+[06-Nov-2025 18:14:27 America/Mexico_City] ✅ Fotos subidas: {"foto1":"uploads\/bajas\/reuso_53_1_20251106_181427.png","foto2":"uploads\/bajas\/reuso_53_2_20251106_181427.png"}
+[06-Nov-2025 18:15:08 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-06 18:15:08
+[06-Nov-2025 18:15:08 America/Mexico_City] ✅ Fotos subidas: {"foto1":"uploads\/bajas\/reuso_53_1_20251106_181508.png","foto2":"uploads\/bajas\/reuso_53_2_20251106_181508.png"}
+[06-Nov-2025 18:54:48 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-06 18:54:48
+[06-Nov-2025 18:54:48 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251106_185448.png","foto_baja2":"uploads\/bajas\/reuso_53_2_20251106_185448.png"}
+[06-Nov-2025 18:54:48 America/Mexico_City] ❌ Error liberar_equipo: mysqli_stmt::bind_param(): Argument #9 cannot be passed by reference
+[07-Nov-2025 11:03:30 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 11:03:30
+[07-Nov-2025 11:03:30 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251107_110330.png"}
+[07-Nov-2025 11:03:30 America/Mexico_City] ❌ Error liberar_equipo: mysqli_stmt::bind_param(): Argument #9 cannot be passed by reference
+[07-Nov-2025 11:14:03 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 11:14:03
+[07-Nov-2025 11:14:03 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251107_111403.png"}
+[07-Nov-2025 11:14:03 America/Mexico_City] ❌ Error liberar_equipo: Unknown column 'foto_baja3' in 'field list'
+[07-Nov-2025 11:17:06 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 11:17:06
+[07-Nov-2025 11:17:06 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251107_111706.png"}
+[07-Nov-2025 11:17:06 America/Mexico_City] ❌ Error liberar_equipo: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE id = ?' at line 11
+[07-Nov-2025 11:31:09 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 11:31:09
+[07-Nov-2025 11:31:09 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251107_113109.png"}
+[07-Nov-2025 11:31:09 America/Mexico_City] 🟢 Finalizado OK | ID=53 | Resultado=REUSO_EN_STOCK
+[07-Nov-2025 16:38:34 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 16:38:34
+[07-Nov-2025 16:38:34 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/baja_50_1_20251107_163834.png"}
+[07-Nov-2025 16:38:34 America/Mexico_City] 🟢 Finalizado OK | ID=50 | Resultado=BAJA_DEFINITIVA
+[07-Nov-2025 17:48:14 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 17:48:14
+[07-Nov-2025 17:48:14 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/comercial_59_1_20251107_174814.png"}
+[07-Nov-2025 17:48:14 America/Mexico_City] 🟢 Finalizado OK | ID=59 | Resultado=ENVIO_A_COMERCIAL
+[07-Nov-2025 18:26:21 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 18:26:21
+[07-Nov-2025 18:26:21 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/nodevuelto_57_1_20251107_182621.png","foto_baja2":"uploads\/bajas\/nodevuelto_57_2_20251107_182621.png","foto_baja3":"uploads\/bajas\/nodevuelto_57_3_20251107_182621.png"}
+[07-Nov-2025 18:26:21 America/Mexico_City] 🟢 Finalizado OK | ID=57 | Resultado=NO_DEVUELTO
+[07-Nov-2025 18:41:02 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 18:41:02
+[07-Nov-2025 18:41:02 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/nodevuelto_60_1_20251107_184102.png","foto_baja2":"uploads\/bajas\/nodevuelto_60_2_20251107_184102.png","foto_baja3":"uploads\/bajas\/nodevuelto_60_3_20251107_184102.png"}
+[07-Nov-2025 18:41:02 America/Mexico_City] 🟢 Finalizado OK | ID=60 | Resultado=NO_DEVUELTO
+[07-Nov-2025 18:43:40 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 18:43:40
+[07-Nov-2025 18:43:40 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/comercial_58_1_20251107_184340.png","foto_baja2":"uploads\/bajas\/comercial_58_2_20251107_184340.png","foto_baja3":"uploads\/bajas\/comercial_58_3_20251107_184340.png"}
+[07-Nov-2025 18:43:40 America/Mexico_City] 🟢 Finalizado OK | ID=58 | Resultado=ENVIO_A_COMERCIAL
+[07-Nov-2025 18:50:45 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 18:50:45
+[07-Nov-2025 18:50:45 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_56_1_20251107_185045.png","foto_baja2":"uploads\/bajas\/reuso_56_2_20251107_185045.png"}
+[07-Nov-2025 18:50:45 America/Mexico_City] 🟢 Finalizado OK | ID=56 | Resultado=REUSO_EN_STOCK
+[07-Nov-2025 19:06:28 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-07 19:06:28
+[07-Nov-2025 19:06:28 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_56_1_20251107_190628.png","foto_baja2":"uploads\/bajas\/reuso_56_2_20251107_190628.png","foto_baja3":"uploads\/bajas\/reuso_56_3_20251107_190628.png"}
+[07-Nov-2025 19:06:28 America/Mexico_City] 🟢 Finalizado OK | ID=56 | Resultado=REUSO_EN_STOCK
+[10-Nov-2025 12:21:32 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-10 12:21:32
+[10-Nov-2025 12:21:32 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_53_1_20251110_122132.png","foto_baja2":"uploads\/bajas\/reuso_53_2_20251110_122132.png"}
+[10-Nov-2025 12:21:32 America/Mexico_City] 🟢 Finalizado OK | ID=53 | Resultado=REUSO_EN_STOCK
+[10-Nov-2025 12:23:24 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2025-11-10 12:23:24
+[10-Nov-2025 12:23:24 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_62_1_20251110_122324.png","foto_baja2":"uploads\/bajas\/reuso_62_2_20251110_122324.png","foto_baja3":"uploads\/bajas\/reuso_62_3_20251110_122324.png"}
+[10-Nov-2025 12:23:24 America/Mexico_City] 🟢 Finalizado OK | ID=62 | Resultado=REUSO_EN_STOCK
+[08-Jan-2026 17:10:32 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2026-01-08 17:10:32
+[08-Jan-2026 17:10:32 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_33_1_20260108_171032.png","foto_baja2":"uploads\/bajas\/reuso_33_2_20260108_171032.png","foto_baja3":"uploads\/bajas\/reuso_33_3_20260108_171032.png"}
+[08-Jan-2026 17:10:32 America/Mexico_City] 🟢 Finalizado OK | ID=33 | Resultado=REUSO_EN_STOCK
+[24-Apr-2026 18:16:06 America/Mexico_City] 🟡 [Inicio liberar_equipo] 2026-04-24 18:16:06
+[24-Apr-2026 18:16:06 America/Mexico_City] ✅ Fotos subidas: {"foto_baja1":"uploads\/bajas\/reuso_65_1_20260424_181606.png","foto_baja2":"uploads\/bajas\/reuso_65_2_20260424_181606.png"}
+[24-Apr-2026 18:16:06 America/Mexico_City] 🟢 Finalizado OK | ID=65 | Resultado=REUSO_EN_STOCK
